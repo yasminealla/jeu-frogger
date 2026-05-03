@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "type": "java",
+            "name": "FroggerApp",
+            "request": "launch",
+            "mainClass": "vue.FroggerApp",
+            "projectName": "Projet_Forgger_L3_b8232ba8"
+        },
+        {
+            "name": "Lancer Frogger",
+            "type": "java",
+            "request": "launch",
+            "mainClass": "vue.FroggerApp",
+            "projectName": "projet_frogger_l3",
+            "vmArgs": "--module-path \"C:/Users/ACER/OneDrive/Bureau/javafx-21/javafx-sdk-21.0.10/lib\" --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}

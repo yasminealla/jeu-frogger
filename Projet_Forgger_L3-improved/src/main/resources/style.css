@@ -1,0 +1,86 @@
+/* ============================================================
+   FROGGER – Style Premium
+   ============================================================ */
+
+/* ---- Boutons du menu ---- */
+.menu-button {
+    -fx-font-family: "Arial Black";
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-padding: 14px 52px;
+    -fx-background-color: linear-gradient(to bottom right, #2ecc40, #007a00);
+    -fx-text-fill: white;
+    -fx-border-radius: 28px;
+    -fx-background-radius: 28px;
+    -fx-border-width: 2.5px;
+    -fx-border-color: #FFD700;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,180,0,0.55), 16, 0.15, 0, 3);
+    -fx-transition: all 0.15s;
+}
+
+.menu-button:hover {
+    -fx-background-color: linear-gradient(to bottom right, #57e763, #00a000);
+    -fx-border-color: #FFF176;
+    -fx-effect: dropshadow(gaussian, rgba(100,255,100,0.75), 24, 0.2, 0, 5);
+    -fx-scale-x: 1.04;
+    -fx-scale-y: 1.04;
+}
+
+.menu-button:pressed {
+    -fx-background-color: linear-gradient(to bottom right, #FFD700, #228B22);
+    -fx-text-fill: #1a1a1a;
+    -fx-scale-x: 0.96;
+    -fx-scale-y: 0.96;
+}
+
+/* ---- Label score (GameOver - ancienne version) ---- */
+.score-label {
+    -fx-font-family: "Arial Black";
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFD700;
+    -fx-effect: dropshadow(gaussian, rgba(255,215,0,0.6), 14, 0.2, 0, 2);
+}
+
+/* ---- Bouton frogger generique ---- */
+.frogger-button {
+    -fx-font-family: "Arial Black";
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 13px 42px;
+    -fx-background-color: linear-gradient(to bottom right, #FFD700, #FFA000);
+    -fx-text-fill: #1a1a1a;
+    -fx-border-radius: 24px;
+    -fx-background-radius: 24px;
+    -fx-border-width: 0;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(255,193,7,0.55), 14, 0.2, 0, 3);
+}
+
+.frogger-button:hover {
+    -fx-background-color: linear-gradient(to bottom right, #FFF176, #FFD700);
+    -fx-effect: dropshadow(gaussian, rgba(255,215,0,0.85), 22, 0.25, 0, 5);
+}
+
+.frogger-button:pressed {
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+}
+
+/* ---- Slider accent or ---- */
+.slider .thumb {
+    -fx-background-color: #FFD700;
+    -fx-background-radius: 50%;
+    -fx-effect: dropshadow(gaussian, rgba(255,215,0,0.7), 8, 0.3, 0, 0);
+}
+
+.slider .track {
+    -fx-background-color: rgba(255,255,255,0.18);
+    -fx-background-radius: 6;
+}
+
+/* ---- Scrollbar (si besoin) ---- */
+.scroll-bar {
+    -fx-background-color: rgba(0,0,0,0.2);
+}
